@@ -1,0 +1,10 @@
+name: Run Master Bot
+on:
+  workflow_dispatch: # يجعلك تشغله يدوياً من الموقع
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - run: pip install pyTelegramBotAPI requests
+      - run: python bot.py
