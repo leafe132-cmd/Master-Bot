@@ -1,0 +1,13 @@
+name: Master Bot Control
+on:
+  workflow_dispatch:
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Install dependencies
+        run: pip install pyTelegramBotAPI requests
+      - name: Run Bot
+        run: python bot.py
+        
